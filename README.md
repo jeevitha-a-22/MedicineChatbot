@@ -18,18 +18,19 @@
 
 
 ## How It Works
-1. The user enters a symptom (e.g., fever, cold, headache).
-2. The input is converted to lowercase for comparison.
-3. The chatbot matches the symptom against predefined conditions.
-4. A corresponding description and guidance message is displayed.
-5. Clicking **More Info** opens a trusted medical website in the browser.
+- The user enters a symptom (e.g., fever, cold, headache).
+- The input is converted to lowercase for comparison.
+- The chatbot matches the symptom against predefined conditions.
+- A corresponding description and guidance message is displayed.
+- Clicking **More Info** opens a trusted medical website in the browser.
 
 
 ## How to Run
-1. Open the project in **Dev-C++ / Code::Blocks / Visual Studio (Windows)**  
-2. Compile using a **Windows compiler (MinGW recommended)**  
-3. Run the executable file  
-4. Enter symptoms and interact with the chatbot  
+- Open the project in Dev-C++
+- Create a Windows Application (C)
+- Paste the source code and save as CHATBOT.c
+- Compile and Run
+- Enter symptoms and interact with the chatbot  
 
 
 ## Applications
