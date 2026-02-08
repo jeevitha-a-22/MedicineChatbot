@@ -1,41 +1,50 @@
-# MedicineChatbot 🩺💬
+# Medicine Chatbot
 
 ## Features
-- Conversational interface for medical queries  
-- Provides basic information about symptoms and medicines  
-- NLP-based query understanding  
-- User-friendly and interactive chatbot system  
-- Encourages consulting healthcare professionals for critical cases  
+- Windows GUI built using **Win32 API**
+- User-friendly input for entering symptoms
+- Displays basic medicine suggestions and guidance
+- Provides external medical reference links (WebMD, WHO, CDC, NHS, etc.)
+- Clickable “More Info” button to open trusted medical websites
+- Case-insensitive symptom matching
+- Light-colored UI for better readability
 
 
 ## Technologies Used
-- Python  
-- Natural Language Processing (NLP)  
-- Machine Learning (Basic)  
-- Rule-based / ML-based response system  
+- C Programming Language  
+- Win32 API  
+- Windows GUI Programming  
+- ShellExecute for external web links  
 
 
-## Working Principle
-1. The user enters a medical or medicine-related query.
-2. The chatbot processes the input using NLP techniques.
-3. Relevant keywords or patterns are identified.
-4. The chatbot generates an appropriate response from its knowledge base.
-5. The response is displayed to the user in a conversational format.
+## How It Works
+1. The user enters a symptom (e.g., fever, cold, headache).
+2. The input is converted to lowercase for comparison.
+3. The chatbot matches the symptom against predefined conditions.
+4. A corresponding description and guidance message is displayed.
+5. Clicking **More Info** opens a trusted medical website in the browser.
+
+
+## How to Run
+1. Open the project in **Dev-C++ / Code::Blocks / Visual Studio (Windows)**  
+2. Compile using a **Windows compiler (MinGW recommended)**  
+3. Run the executable file  
+4. Enter symptoms and interact with the chatbot  
 
 
 ## Applications
-- Preliminary healthcare guidance  
-- Medical information support systems  
-- Educational tool for learning AI in healthcare  
-- Chatbot-based healthcare assistants  
+- Educational healthcare chatbot demo  
+- Learning project for Win32 GUI programming  
+- Beginner-level medical assistance systems  
+- Desktop-based chatbot applications  
 
 
 ## Future Enhancements
-- Integration with Deep Learning models  
-- Real-time database of medicines  
-- Symptom severity analysis  
-- Voice-based interaction  
-- Integration with web or mobile applications  
+- Integration with AI / NLP models
+- Support for multiple symptoms
+- Database-driven medical knowledge base
+- Voice-based interaction
+- Cross-platform GUI support
 
 
 ## Author
